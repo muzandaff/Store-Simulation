@@ -1,0 +1,38 @@
+Our Plans for Creating this Program: 
+
+1. Initilization:
+  a) Set up the simulation parameters, such as store operating hours and maximum simulation time (720 minutes).
+  b) Seed the random generator.
+
+2. Checkout Lines Setup:
+  a) Prompt the user to input the number of checkout lines (1-10).
+  b) Create data structures to represent checkout lines, each with its own queue and statistics.
+
+3. Simulation Loop: 
+  a) Iterate over each minute of the simulation (from 0 to 720 minutes).
+  b) Handle customer arrivals, shopping, and joining checkout lines.
+  c) Update checkout lines' status based on customer departures and queue lengths.
+  d) Continuously add customers to checkout lines until the store closes or all customers are served.
+
+4. Customer Generation:
+  a) Randomly generate the number of customers arriving each minute (1-3 customers).
+  b) Generate the number of items each customer will purchase based on specified probabilities.
+
+5. Customer Checkout:
+  a) Calculate each customer's shopping time based on the number of items and average time per item (30 seconds to 1 minute per item).
+  b) Assign each customer an enter queue time and exit queue time based on current simulation time and shopping time.
+  c) Place customers into the shortest checkout line.
+
+6. Checkout Line Management:
+  a) Track statistics for each checkout line, such as total customers served, total items processed, maximum queue length, idle time, and overtime.
+  b) Update statistics as customers join and leave checkout lines.
+  
+7. Simulation Completion:
+  a) Once the simulation time reaches the closing time (720 minutes), continue serving remaining customers until all checkout lines are empty.
+
+8. Output:
+  a) Print the statistics for each checkout line, including total customers served, total items processed, maximum queue length, idle time, and overtime.
+
+9. Additional Notes: 
+  a) Implement necessary classes and structures for linked lists and queues.
+  b) Ensure proper error handling and validation of user inputs.
